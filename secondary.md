@@ -7,4 +7,4 @@
 <p align="center">
 <img width="500" src=https://imgur.com/xosEB48.png>
 
-i just want my friends back. i mean. im acting like i lost everyone. but fuck do i feel miserable. i just want them back. i miss talking and.. and all that stuff. what did i do wrong.
+i dont want to die or anything. but im really hurt. come back to me. come back to me please. im so tired. im so sad. im so lonely. im so bored. i feel lost and awful. 
