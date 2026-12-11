@@ -7,4 +7,4 @@
 <p align="center">
 <img width="500" src=https://imgur.com/6VFtyin.png>
 
-this is just how the universe works. i'm not religious, not at all, but i believe the universe is speaking to me through my relationships. it's trying to tell me something, it's all about me. i got a friend back and in return, it took one away from me. it said that their time was up and that i got what i wanted: a replacement. that's not how it's supposed to work. i'm so dizzy. holy shit this medicine is making me woozy. but i know what it wants from me. i get a friend back and it takes one away from me. can you be fucking consistent? please? you give me these hallucinations that make no fuckign sense, you make me dream things, i have visions, i have visions and theyre all weird.
+this damn thing is a liar im tired of trying to find replacements im tired of rebound im tired of chasing that high why am i treated this way none of it is fair i hope it's proud of what it's doing to me right now 
